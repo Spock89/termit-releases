@@ -1,0 +1,8 @@
+{
+  "version": "1.0.0",
+  "notes": "Termit pro macOS 15+ (Intel i Apple Silicon). Stáhněte zip ze složky vydani, rozbalte a přesuňte aplikaci do složky Aplikace.\n\nPři prvním spuštění: pravý klik na aplikaci → Otevřít (aplikace není podepsaná u Applu).\n\nVerze 1.0.0:\n- První vydání pod názvem Termit\n- Záložky drží spojení i při přepínání, ruční odpojení záložku nezavře\n- Při neúspěšném připojení se ukáže důvod\n- Hesla jsou uložená v Keychainu\n- Hlídání a instalace nových verzí přímo z aplikace",
+  "url": "https://raw.githubusercontent.com/Spock89/termit-releases/main/vydani/Termit_1.0.0.zip",
+  "sha256": "03f17faf33090bec57629e2a5e71bb49472d6674d36b3373f08ff14b071621fe",
+  "signature": "xeBeY0HOTvK+0RgDAgj5StSY2x2winKz09RCzNZf/j2xYlq81xmiq++rMaFEeucKZy7jptMOd/OrNTi3I3ZGDA==",
+  "minimumSystem": "15.0"
+}
