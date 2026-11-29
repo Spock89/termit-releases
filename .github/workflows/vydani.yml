@@ -1,0 +1,30 @@
+# Z každé nové verze (latest.json + vydani/Termit_<verze>.zip) udělá vydání na stránce Releases.
+name: Vydání
+on:
+  push:
+    branches: [main]
+    paths: [latest.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Vytvořit vydání
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          VER=$(jq -r .version latest.json)
+          ZIP="vydani/Termit_${VER}.zip"
+          test -f "$ZIP" || { echo "Chybí $ZIP"; exit 1; }
+          if gh release view "v$VER" >/dev/null 2>&1; then
+            echo "Vydání v$VER už existuje"; exit 0
+          fi
+          jq -r .notes latest.json > notes.md
+          cp "$ZIP" "Termit_${VER}.zip"
+          gh release create "v$VER" "Termit_${VER}.zip" latest.json \
+            --title "Termit $VER" --notes-file notes.md --latest
