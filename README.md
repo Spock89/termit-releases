@@ -4,7 +4,7 @@ SSH terminál pro macOS ve stylu PuTTY – uložené sessions, záložky, přesm
 
 ## Stažení
 
-**[Stáhnout Termit 1.0.0](https://github.com/Spock89/termit-releases/raw/main/vydani/Termit_1.0.0.zip)** – rozbalte a přesuňte `Termit.app` do složky Aplikace. Starší verze jsou ve složce [vydani](vydani).
+Nejnovější verze je v části **[Releases](https://github.com/Spock89/termit-releases/releases/latest)** – stáhněte soubor `Termit_….zip` (v části Assets), rozbalte a přesuňte `Termit.app` do složky Aplikace.
 
 Při prvním spuštění: pravý klik na aplikaci → **Otevřít** (aplikace není podepsaná u Applu).
 
