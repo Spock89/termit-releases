@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "notes": "Termit pro macOS 15+ (Intel i Apple Silicon). Stáhněte soubor `.zip` v části Assets, rozbalte a přesuňte aplikaci do složky Aplikace.\n\nPři prvním spuštění: pravý klik na aplikaci → Otevřít (aplikace není podepsaná u Applu).\n\nVerze 1.0.1:\n- V Nastavení volba, kam ukládat hesla (soubor jen pro váš účet / klíčenka macOS / neukládat), s vysvětlením každé možnosti\n- Výchozí je soubor jen pro váš účet – macOS se už neptá na heslo svazku klíčů\n- V dialogu hesla volba „Zapamatovat heslo“ – uloží se až po úspěšném přihlášení\n- Špatné uložené heslo se zapomene a při dalším připojení se Termit zeptá znovu",
-  "url": "https://raw.githubusercontent.com/Spock89/termit-releases/main/vydani/Termit_1.0.1.zip",
-  "sha256": "3c1f0301f6ffd6725fc939773a57183c1124a49ad2e53f689904ae3ede16f9c9",
-  "signature": "96oVmoNCdlOaA4yMOaQRXUTQeNgLUER49HoU3nI8UgPaLI4ycStVYHkKhqjOIsd0FimuEwHgayfKJLknL4vqAA==",
+  "version": "1.0.2",
+  "notes": "Termit pro macOS 15+ (Intel i Apple Silicon). Stáhněte soubor `.zip` v části Assets, rozbalte a přesuňte aplikaci do složky Aplikace.\n\nPři prvním spuštění: pravý klik na aplikaci → Otevřít (aplikace není podepsaná u Applu).\n\nVerze 1.0.2:\n- Oprava: změna velikosti okna (i schování postranního panelu po připojení) se znovu posílá serveru, takže menu typu dietpi-config, mc nebo htop se vykreslí na celou šířku",
+  "url": "https://raw.githubusercontent.com/Spock89/termit-releases/main/vydani/Termit_1.0.2.zip",
+  "sha256": "08e0853b7087e4a2497079a9008570fbe447bf3491d9e76d0b74f99450053445",
+  "signature": "TdNesmrwz2/mldBEfv5ts/GLX5sD44Ru5SHKlxZOjby5ymMwG3RegU5OOYgt9UvJA0FSj8L1VK8x6n7oef0TBA==",
   "minimumSystem": "15.0"
 }
